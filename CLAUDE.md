@@ -154,6 +154,10 @@ Branch model (same as pinballwizard2023's fork):
   regenerates if deleted.
 - `table.ini.base` (newer): full settings list for a table, so custom settings
   survive table updates (updates overwrite custom `.vbs` and `.ini`).
+- `BallImage = /tmp/retrofe/UCE/BYOG/assets/balls/...` paths are valid on the
+  4KP under VPXS (the loader hooks the AtGames system); don't flag them.
+- `AAFactor` > 1 is fine on lightweight tables that hold 60 FPS (e.g. Wonka
+  at 1.15). The performance batches remove it only where Brandon lists it.
 - `PauseResumeCountdownSeconds` (`[Player]` block) is INI-configurable;
   Brandon runs 3 (default 5). No user-configurable playfield-present watchdog
   timeout exists.
